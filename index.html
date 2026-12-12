@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website buat pacar tercintaa</title>
+
+    <style>
+        body {
+            background: pink;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+            background-color: pink;
+        }
+        @keyframes introKeluar {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+        .container {
+            background: white;
+            max-width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #0002;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #FF1493;
+        }
+
+
+/* Animasi bunga */
+.flower {
+    position: fixed;
+    top: -50px;
+    font-size: 25px;
+    animation: jatuh 4s linear infinite;
+    pointer-events: none;
+    z-index: 10;
+}
+
+
+@keyframes jatuh {
+    0% {
+        top: -50px;
+        transform: rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        top: 100vh;
+        transform: rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Animasi pembukaan */
+.intro {
+    position: fixed;
+    inset: 0;
+    background: #ffc0cb;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: introKeluar 1.5s ease 10s forwards;
+}
+
+.intro h1 {
+    color: white;
+    font-size: 35px;
+    animation: muncul 2s ease;
+}
+
+.intro .bunga {
+    font-size: 55px;
+    animation: goyang 2s infinite;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes goyang {
+    50% {
+        transform: rotate(15deg) scale(1.2);
+    }
+}
+
+@keyframes introKeluar {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+
+@keyframes jatuh {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: pink;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="flower" style="left:10%; animation-delay:0s;">🌸</div>
+<div class="flower" style="left:25%; animation-delay:2s;">🌷</div>
+<div class="flower" style="left:40%; animation-delay:1s;">🌺</div>
+<div class="flower" style="left:55%; animation-delay:3s;">🌸</div>
+<div class="flower" style="left:70%; animation-delay:1.5s;">🌷</div>
+<div class="flower" style="left:85%; animation-delay:4s;">🌺</div>
+<div class="flower" style="left:95%; animation-delay:2.5s;">🌸</div>
+
+
+<div class="intro">
+    <div class="bunga">🌸🌷🌸</div>
+    <h1>Hai, Sayangnyaaaa akuuuu! 💗</h1>
+    <p>Welcome to my little world</p>
+    <div class="bunga">🌷🌸🌷</div>
+</div>
+
+    <div class="container">
+
+        <h1>Hii,sayaanggnyaaaa akuuu</h1>
+
+        <img src="WhatsApp Image 2026-12-12 at 15.53.07.jpeg"
+             alt="">
+
+        <h2>Sayang aku mauuu ngomong</h2>
+
+        <p>
+            Akuuuu tuuuuu sayaaanggg baaaaaangeettt samaaa kamuuuu,gaaa kerasaaa yaaaa kitaaa udaahhh mauuu 7 bulaann ajaaaaa sayaaaaaanggg padahaalll akuuu duluuu gaaaa taauuu bakaalll pacaraann selamaaa iniii,walaupuunn masiii banyaaakk beranteemmnyaaaa tapiii kitaaa selaluuu punyaaa caraaa buaattt baaiikaann lagiii,lucuuuu gaaaa siiihhh sayaaaanggg duluuuu kitaaaa passs awaalll dekeetttt hahahhaa siapaaa yaaaa yaanggg duluuaann mintaaa pacaraaann😘😘🥰,hihihi akuuuu sayaaaaaanggg baaaaaangeettt samaaa kamuuuu jadiii cewee yaaaanggg baikkk yaaaa cantiiii selaluuu dengerinnn kataaa mamaaaa jangaann nakaallll kaloo diii kasiii tauuuu trusss jugaaaa jagaaa kesehatannyaa jangaann keseringan maaamm yaanggg pedeessss sayaaaaaanggg nantiii sakitttt cintaaaaaa kalooo sakittt kaann nantiii dheaaaanyaaa nangisssss nononoo🥰🥰🥺☹️😘😘,sekolaahhh yaaaanggg baikkk jangann nakalll diii sekolaahhh yaaaa sayaaanggnyaaa akuuuu lopyouuuu sayaaaangggnyaaa akuuuuuu
+        </p>
+
+        <button onclick="alert('LOVEE YOUUU TOOO SAYAAAAANGGGGG😍😍!')">
+            Klik AKU
+        </button>
+
+    </div>
+
+</body>
+</html>
